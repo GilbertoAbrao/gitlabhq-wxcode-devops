@@ -1,0 +1,8 @@
+# [wxcode] Dockerfile customizado para wxcode-devops
+# Baseado na imagem oficial do GitLab CE com rebrand aplicado
+#
+# TODO: Implementar quando necessário (Fase 4+)
+#
+# FROM gitlab/gitlab-ce:latest
+# COPY rebrand/ /tmp/wxcode-rebrand/
+# RUN /tmp/wxcode-rebrand/apply-rebrand.sh

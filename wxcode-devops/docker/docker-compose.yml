@@ -1,0 +1,21 @@
+# [wxcode] Docker Compose para ambiente de desenvolvimento do wxcode-devops
+version: '3.8'
+
+services:
+  wxcode-devops:
+    image: gitlab/gitlab-ce:latest
+    hostname: devops-staging.wxcode.com
+    restart: always
+    ports:
+      - "443:443"
+      - "80:80"
+      - "22:22"
+    volumes:
+      - config:/etc/gitlab
+      - logs:/var/log/gitlab
+      - data:/var/opt/gitlab
+
+volumes:
+  config:
+  logs:
+  data:
